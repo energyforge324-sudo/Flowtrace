@@ -1,6 +1,6 @@
 # FlowTrace
 
-FlowTrace 3.3.0 User Manual.
+FlowTrace 3.3.3 User Manual.
 
 - Online: https://energyforge324-sudo.github.io/Flowtrace/
 - PDF: [FlowTrace_User_Manual.pdf](FlowTrace_User_Manual.pdf)
